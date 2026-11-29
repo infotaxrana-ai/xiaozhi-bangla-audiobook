@@ -3872,6 +3872,15 @@
       "source_id": "golpo-kothar-asor"
     },
     {
+      "title": "নিতাই ও মহাপুরুষ (Nitai and the Holy Man)",
+      "category": "audiobook",
+      "audio_url": "https://www.buzzsprout.com/1194824/episodes/20123619-nitai-and-the-holy-man.mp3",
+      "id": "pod-0aaeb0f3e398c286",
+      "author": "Rajib Ghosh and Rudra Dutta",
+      "performer": "গল্প-কথার আসর",
+      "source_id": "golpo-kothar-asor"
+    },
+    {
       "title": "নিধিরামের নির্বন্ধ (Nidhiram's Appeal)",
       "category": "audiobook",
       "audio_url": "https://www.buzzsprout.com/1194824/episodes/8099943-nidhiram-s-appeal.mp3",
@@ -4029,6 +4038,15 @@
       "category": "audiobook",
       "audio_url": "https://www.buzzsprout.com/1194824/episodes/12203212-padmini-the-lotus-of-rajputana-story-4-from-the-regaliana-collection.mp3",
       "id": "pod-767fb26756fc7ae5",
+      "author": "Rajib Ghosh and Rudra Dutta",
+      "performer": "গল্প-কথার আসর",
+      "source_id": "golpo-kothar-asor"
+    },
+    {
+      "title": "পরভৃৎ - সীতা থেকে শুরু (আধুনিকী) ২ (The Cuckoo’s Egg - Story 2 from \"Let’s Start from Seeta: Modern Times\")",
+      "category": "audiobook",
+      "audio_url": "https://www.buzzsprout.com/1194824/episodes/20123613-the-cuckoo-s-egg-story-2-from-let-s-start-from-seeta-modern-times.mp3",
+      "id": "pod-72944ea97e3b5211",
       "author": "Rajib Ghosh and Rudra Dutta",
       "performer": "গল্প-কথার আসর",
       "source_id": "golpo-kothar-asor"
@@ -8166,7 +8184,7 @@
     }
   ],
   "schema_version": 1,
-  "total": 907,
+  "total": 909,
   "bitrate_verified": false,
   "mode": "audiobook",
   "playback_verified": false
